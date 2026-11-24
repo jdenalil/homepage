@@ -4,7 +4,7 @@ layout: post
 
 my favorite airport lounges
 
-1. Quantas - LHR 🇬🇧
+1. Qantas - LHR 🇬🇧
 2. Capital One Landing - LGA 🇺🇸
 3. Capital One - DEN 🇺🇸
 4. Capital One - IAD 🇺🇸

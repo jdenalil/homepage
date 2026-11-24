@@ -13,6 +13,8 @@
 
   {%-seo title=false-%}
 
+  {%- if site.favicon %}
   <link rel="shortcut icon" type="image/x-icon" href="{{ site.favicon | relative_url }}" />
+  {%- endif %}
   <link rel="stylesheet" href="{{ "/assets/css/main.css" | relative_url }}" />
 </head>

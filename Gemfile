@@ -2,4 +2,6 @@
 
 source "https://rubygems.org"
 
-gem "kramdown-parser-gfm"
+# Match the GitHub Pages build environment.
+gem "github-pages", group: :jekyll_plugins
+gem "webrick" # needed by `jekyll serve` on Ruby 3+

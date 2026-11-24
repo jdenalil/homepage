@@ -1,10 +1,15 @@
 title: ~jason
-description: !
 
 url: https://jdenalil.github.io
 
+# Theme is vendored in this repo (fork of riggraz/no-style-please). Without this,
+# GitHub Pages also applies jekyll-theme-primer and ships an unused style.css.
+theme: null
+
+plugins:
+  - jekyll-seo-tag
+
 theme_config:
-  appearance: "light"
   back_home_text: ".."
   date_format: "%Y-%m-%d"
   show_description: false
