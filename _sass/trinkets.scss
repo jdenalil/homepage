@@ -1,0 +1,24 @@
+// ASCII coin / crown / sword at the bottom of the homepage.
+// Static until dragged; behavior lives in assets/js/trinkets.js.
+
+.trinkets {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  margin-top: 4rem;
+  perspective: 400px;
+}
+
+.trinket {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.1;
+  font-weight: bold;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: pan-y; // horizontal drag spins, vertical still scrolls
+
+  &.grabbing { cursor: grabbing; }
+}
