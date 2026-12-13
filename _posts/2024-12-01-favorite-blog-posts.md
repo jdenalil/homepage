@@ -15,3 +15,6 @@ layout: post
 - [general robotics](https://substack.com/@generalrobots)
 - [amit's A* pages](https://theory.stanford.edu/~amitp/GameProgramming/index.html)
 - [controls challenges](https://janismac.github.io/ControlChallenges/)
+
+### Management:
+- [welcome to the room](https://www.jsnover.com/blog/2026/02/01/welcome-to-the-room/)
