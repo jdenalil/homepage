@@ -10,6 +10,7 @@ layout: post
 - [an engineer's perspective on hiring](https://jyn.dev/an-engineers-perspective-on-hiring)
 - [design](https://paws.kettering.edu/~jhuggins/humor/design.html)
 - [do the simplest thing that could possibly work](https://www.seangoedecke.com/the-simplest-thing-that-could-possibly-work/)
+- [technical review at oxide](https://rfd.shared.oxide.computer/rfd/0801)
 
 ### Robotics:
 - [general robotics](https://substack.com/@generalrobots)
